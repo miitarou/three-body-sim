@@ -1,5 +1,5 @@
 [workspace]
-authors = ["miitarou <miitarou@miitarou.com>"]
+authors = ["miitarou <44960684+miitarou@users.noreply.github.com>"]
 channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
 name = "three-body-sim"
 platforms = ["osx-arm64"]

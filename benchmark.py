@@ -9,6 +9,10 @@ import time
 import numpy as np
 import subprocess
 import sys
+from pathlib import Path
+
+# このスクリプトが置かれているディレクトリ（mojo_physics の実行場所）
+SCRIPT_DIR = Path(__file__).resolve().parent
 
 # NumPy版の物理計算（nbody_simulation_advanced.pyから抽出）
 G = 1.0
@@ -120,7 +124,7 @@ def benchmark_mojo(steps: int = 10000) -> tuple:
         ['./mojo_physics'],
         capture_output=True,
         text=True,
-        cwd='/Users/miitarou/three-body-sim'
+        cwd=SCRIPT_DIR
     )
     elapsed = time.perf_counter() - start
 
